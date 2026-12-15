@@ -97,13 +97,26 @@ body{
 }
 /*End Order styling*/
 
+.product-right,
+.holiday-left,
+.marshmallow-left {
+    display: flex;
+    flex-direction: column;     /* keep title, text and button stacked */
+    justify-content: center;    /* center them vertically */
+}
+
+/* Holiday menu banner*/
 .product img {
     max-width: 100%;
+    object-fit: contain;
+    height: 100%;
+    display: block;
 
 }
 
 .product {
     display: flex;
+    margin-top: 30px;
     margin-left: 35px;
     margin-right: 35px;
    
@@ -113,14 +126,13 @@ body{
 .product-right {
     max-width: 50%;
     width: 50%;
-    padding: 20px;
 }
 
 .product-title{
     width: 100%;
     text-align: center;
     color: #006342;
-    margin: auto;
+    margin:auto;
     font-size: 50px;
 }
 
@@ -132,6 +144,7 @@ body{
     text-align: center;
     margin: auto;
     cursor: pointer;
+    margin-bottom: 30px;
 }
 
 .product-button-white{
@@ -157,3 +170,187 @@ body{
 .product-button:hover{
     background-color: #e0e4db;
 }
+/*End Holiday menu banner*/
+
+/*Marshmallow banner*/
+.marshmallow img {
+    max-width: 100%;
+    object-fit: contain;
+    height: 100%;
+    display: block;
+
+}
+
+.marshmallow {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-left: 35px;
+    margin-right: 35px;
+    margin-top: 30px;
+}
+
+.marshmallow-left,
+.marshmallow-right {
+    max-width: 50%;
+    width: 50%;
+}
+
+.marshmallow-title{
+    width: 100%;
+    text-align: center;
+    color: #006342;
+    margin: auto;
+    font-size: 50px;
+}
+
+.fav-button{
+    border: 1px solid #006342;
+    max-width: max-content;
+    padding: 5px 20px 5px 20px;
+    border-radius: 40px;
+    text-align: center;
+    margin: auto;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.fav-button-white{
+    color: #006342;
+}
+
+.product-button-black{
+    color: black;
+    border-color: black;
+}
+
+.marshmallow-description{
+    margin-left: 20px;
+    max-width: 450px;
+    margin: auto;
+    text-align: center;
+    margin-top: 35px;
+    line-height: 1.5;
+    font-size: 18px;
+    color: #006342;
+}
+
+.fav-button:hover{
+    background-color: #e0e4db;
+}
+
+/*holiday banner*/
+.holiday img {
+    max-width: 100%;
+    object-fit: contain;
+    height: 100%;
+    display: block;
+
+}
+
+.holiday {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-left: 35px;
+    margin-right: 35px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    background-color: #256142;
+}
+
+.holiday-left,
+.holiday-right {
+    max-width: 50%;
+    width: 50%;
+}
+
+.holiday-title{
+    width: 100%;
+    text-align: center;
+    color: white;
+    margin: auto;
+    font-size: 50px;
+}
+
+.order-now-button{
+    border: 1px solid white;
+    background-color: white;
+    max-width: max-content;
+    padding: 5px 20px 5px 20px;
+    border-radius: 40px;
+    text-align: center;
+    margin: auto;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.order-button-white{
+    color:#256142;
+}
+
+.product-button-black{
+    color: black;
+    border-color: black;
+}
+
+.holiday-description{
+    margin-left: 20px;
+    max-width: 450px;
+    margin: auto;
+    text-align: center;
+    margin-top: 35px;
+    line-height: 1.5;
+    font-size: 18px;
+    color: white;
+}
+
+.order-now-button:hover{
+    background-color: #e0e4db;
+}
+/*holiday banner end*/
+
+
+/* Tablet / half-screen: stack image on top, text underneath */
+@media (max-width: 1024px) {
+    .order-banner{
+        background-color: #00754a;
+        padding: 30px;
+        margin: 0%;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .product,
+    .holiday,
+    .marshmallow {
+        flex-direction: column;      /* stack instead of side by side */
+        margin: 0%;
+        margin-bottom: 30px;
+    }
+
+    .product-left,
+    .product-right,
+    .holiday-left,
+    .holiday-right,
+    .marshmallow-left,
+    .marshmallow-right {
+        width: 100%;
+        max-width: 100%;             /* undo the 50% limit */
+    }
+
+    .product-left,
+    .holiday-right,
+    .marshmallow-right {
+        padding: 0;                  /* lets the image go edge to edge */
+    }
+
+    .product img,
+    .holiday img,
+    .marshmallow img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
